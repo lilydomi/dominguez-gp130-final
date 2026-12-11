@@ -2,10 +2,6 @@
 
 This project compares aftershock activity following the 2014 South Napa and 1994 Northridge earthquakes.
 
-## Scientific question
-
-How do the aftershock decay patterns and spatial distributions differ between the two earthquakes? How sensitive are the estimated decay parameters to the magnitude cutoff and the time after the mainshock when the analysis begins?
-
 ## Workflow
 
 The analysis is organized as a Jupyter notebook so each step can be run and inspected.
